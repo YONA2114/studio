@@ -6,12 +6,12 @@ import { motion } from "framer-motion";
 import Image from "next/image";
 
 const categories = [
-  { name: "Mattresses", image: "https://picsum.photos/seed/cat-1/600/800", count: "45 Items" },
-  { name: "Double Beds", image: "https://picsum.photos/seed/cat-2/600/800", count: "32 Items" },
-  { name: "Wardrobes", image: "https://picsum.photos/seed/cat-3/600/800", count: "28 Items" },
-  { name: "Sofa Sets", image: "https://picsum.photos/seed/cat-4/600/800", count: "15 Items" },
-  { name: "Dining Tables", image: "https://picsum.photos/seed/cat-5/600/800", count: "12 Items" },
-  { name: "Office Furniture", image: "https://picsum.photos/seed/cat-6/600/800", count: "22 Items" },
+  { name: "Mattresses", image: "https://picsum.photos/seed/cat-1/600/800" },
+  { name: "Double Beds", image: "https://picsum.photos/seed/cat-2/600/800" },
+  { name: "Wardrobes", image: "https://picsum.photos/seed/cat-3/600/800" },
+  { name: "Sofa Sets", image: "https://picsum.photos/seed/cat-4/600/800" },
+  { name: "Dining Tables", image: "https://picsum.photos/seed/cat-5/600/800" },
+  { name: "Office Furniture", image: "https://picsum.photos/seed/cat-6/600/800" },
 ];
 
 export function Categories() {
@@ -48,9 +48,6 @@ export function Categories() {
               
               <div className="absolute bottom-8 left-8 right-8 flex justify-between items-end">
                 <div className="space-y-1">
-                  <p className="text-xs font-bold uppercase tracking-widest text-primary mb-2 opacity-0 group-hover:opacity-100 transition-opacity translate-y-4 group-hover:translate-y-0 duration-300">
-                    {cat.count}
-                  </p>
                   <h3 className="text-2xl font-headline font-bold text-white">{cat.name}</h3>
                 </div>
               </div>
