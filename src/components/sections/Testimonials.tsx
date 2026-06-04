@@ -38,7 +38,7 @@ export function Testimonials() {
           
           <div className="space-y-6">
             <span className="text-primary font-bold uppercase tracking-[0.3em] text-sm">Testimonials</span>
-            <h2 className="text-4xl md:text-5xl font-headline font-bold">Trusted by 500+ <br />Families</h2>
+            <h2 className="text-4xl md:text-5xl font-headline font-bold">Trusted by 150+ <br />Families</h2>
             <div className="flex items-center gap-4 py-4">
               <div className="flex text-primary">
                 {[...Array(5)].map((_, i) => <Star key={i} fill="currentColor" className="h-5 w-5" />)}
