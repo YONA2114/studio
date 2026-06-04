@@ -1,4 +1,3 @@
-
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
@@ -54,7 +53,8 @@
     @apply border-border;
   }
   body {
-    @apply bg-background text-foreground font-body;
+    @apply bg-background text-foreground font-body antialiased;
+    scroll-behavior: smooth;
   }
   h1, h2, h3, h4, h5, h6 {
     @apply font-headline;
@@ -69,8 +69,9 @@
   @apply bg-black/60 backdrop-blur-lg border border-white/5;
 }
 
+/* Custom Scrollbar for a premium feel */
 ::-webkit-scrollbar {
-  width: 8px;
+  width: 6px;
 }
 
 ::-webkit-scrollbar-track {
@@ -79,4 +80,20 @@
 
 ::-webkit-scrollbar-thumb {
   @apply bg-primary/20 hover:bg-primary/40 rounded-full transition-colors;
+}
+
+/* Mobile-first optimizations */
+@media (max-width: 640px) {
+  .section-padding {
+    @apply py-16 px-4;
+  }
+}
+
+.animate-float {
+  animation: float 6s ease-in-out infinite;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
 }
