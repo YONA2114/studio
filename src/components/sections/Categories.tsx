@@ -4,7 +4,6 @@
 import React from "react";
 import { motion } from "framer-motion";
 import Image from "next/image";
-import { ArrowUpRight } from "lucide-react";
 
 const categories = [
   { name: "Mattresses", image: "https://picsum.photos/seed/cat-1/600/800", count: "45 Items" },
@@ -53,9 +52,6 @@ export function Categories() {
                     {cat.count}
                   </p>
                   <h3 className="text-2xl font-headline font-bold text-white">{cat.name}</h3>
-                </div>
-                <div className="w-12 h-12 glass rounded-full flex items-center justify-center -translate-y-4 group-hover:translate-y-0 opacity-0 group-hover:opacity-100 transition-all duration-300">
-                  <ArrowUpRight className="text-white h-5 w-5" />
                 </div>
               </div>
             </motion.div>
