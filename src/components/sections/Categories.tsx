@@ -30,7 +30,7 @@ export function Categories() {
     },
     { 
       name: "Office Furniture", 
-      image: PlaceHolderImages.find(img => img.id === "office-setup")! 
+      image: PlaceHolderImages.find(img => img.id === "office-furniture-category")! 
     },
   ];
 
