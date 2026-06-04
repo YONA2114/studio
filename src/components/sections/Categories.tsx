@@ -8,7 +8,7 @@ import { PlaceHolderImages } from "@/lib/placeholder-images";
 export function Categories() {
   const categories = [
     { 
-      name: "Mattresses", 
+      name: "Dining Tables", 
       image: PlaceHolderImages.find(img => img.id === "mattress-premium")! 
     },
     { 
