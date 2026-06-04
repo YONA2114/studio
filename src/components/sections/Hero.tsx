@@ -56,12 +56,12 @@ export function Hero() {
             key={i}
             className="absolute w-1 h-1 bg-primary/30 rounded-full"
             initial={{ 
-              x: particle.x, 
-              y: particle.y,
+              left: particle.x, 
+              top: particle.y,
               opacity: 0 
             }}
             animate={{ 
-              y: [null, "-20%"],
+              top: [null, "-20%"],
               opacity: [0, 1, 0] 
             }}
             transition={{ 
@@ -99,9 +99,11 @@ export function Hero() {
           transition={{ duration: 0.5, delay: 0.4 }}
           className="flex flex-col sm:flex-row items-center justify-center gap-6"
         >
-          <Button size="lg" className="rounded-full px-10 h-16 text-lg font-bold bg-primary hover:bg-primary/90 shadow-2xl shadow-primary/20 group">
-            Explore Collection
-            <ChevronDown className="ml-2 h-5 w-5 transition-transform group-hover:translate-y-1" />
+          <Button size="lg" className="rounded-full px-10 h-16 text-lg font-bold bg-primary hover:bg-primary/90 shadow-2xl shadow-primary/20 group" asChild>
+            <a href="#categories">
+              Explore Collection
+              <ChevronDown className="ml-2 h-5 w-5 transition-transform group-hover:translate-y-1" />
+            </a>
           </Button>
           <Button size="lg" variant="outline" className="rounded-full px-10 h-16 text-lg font-bold glass hover:bg-white/10 group">
             <PlayCircle className="mr-2 h-5 w-5" />
