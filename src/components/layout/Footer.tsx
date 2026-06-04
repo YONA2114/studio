@@ -1,4 +1,3 @@
-
 "use client";
 
 import React from "react";
@@ -36,7 +35,7 @@ export function Footer() {
           <div>
             <h4 className="text-lg font-bold mb-8 uppercase tracking-widest text-primary">Quick Links</h4>
             <ul className="space-y-4">
-              {["Showroom", "About Us", "AI Matchmaker", "Inspiration Gallery", "Contact Us"].map((item, i) => (
+              {["Showroom", "About Us", "Inspiration Gallery", "Contact Us"].map((item, i) => (
                 <li key={i}>
                   <Link href="#" className="text-muted-foreground hover:text-white transition-colors">
                     {item}

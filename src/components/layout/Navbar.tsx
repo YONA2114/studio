@@ -1,4 +1,3 @@
-
 "use client";
 
 import React, { useState, useEffect } from "react";
@@ -20,10 +19,9 @@ export function Navbar() {
   }, []);
 
   const navLinks = [
-    { name: "Collection", href: "#showcase" },
+    { name: "Collection", href: "#categories" },
     { name: "About", href: "#about" },
     { name: "Categories", href: "#categories" },
-    { name: "AI Matchmaker", href: "#ai-match" },
     { name: "Gallery", href: "#gallery" },
     { name: "Contact", href: "#contact" },
   ];
