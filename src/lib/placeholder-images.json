@@ -43,6 +43,12 @@
       "imageHint": "double bed"
     },
     {
+      "id": "gallery-luxury-suite",
+      "description": "High-end luxury suite bedroom design",
+      "imageUrl": "https://i.pinimg.com/originals/ed/cf/be/edcfbedcb31471868e328307889cfd16.jpg",
+      "imageHint": "luxury bedroom"
+    },
+    {
       "id": "curtains-decor",
       "description": "Premium velvet curtains in a high-end interior",
       "imageUrl": "https://picsum.photos/seed/curtain-1/800/600",

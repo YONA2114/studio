@@ -8,7 +8,7 @@ import { PlaceHolderImages } from "@/lib/placeholder-images";
 export function Gallery() {
   const images = [
     { 
-      image: PlaceHolderImages.find(img => img.id === "bedroom-inspiration")!,
+      image: PlaceHolderImages.find(img => img.id === "gallery-luxury-suite")!,
       title: "Luxury Suite", 
       size: "tall" 
     },
