@@ -114,7 +114,7 @@ export function Contact() {
             allowFullScreen={true} 
             loading="lazy" 
             referrerPolicy="no-referrer-when-downgrade"
-            className="grayscale contrast-125 opacity-80 hover:opacity-100 transition-opacity duration-500"
+            className="w-full h-full"
           ></iframe>
         </motion.div>
       </div>
