@@ -60,8 +60,8 @@ export function Navbar() {
               <Phone className="h-5 w-5" />
             </a>
           </Button>
-          <Button className="rounded-full bg-primary hover:bg-primary/90 text-primary-foreground font-bold px-6">
-            Book Consultation
+          <Button className="rounded-full bg-primary hover:bg-primary/90 text-primary-foreground font-bold px-6" asChild>
+            <a href="#contact">Book Consultation</a>
           </Button>
         </div>
 
@@ -87,8 +87,8 @@ export function Navbar() {
               {link.name}
             </Link>
           ))}
-          <Button className="w-full rounded-full bg-primary py-6 text-lg font-bold">
-            Call Showroom
+          <Button className="w-full rounded-full bg-primary py-6 text-lg font-bold" asChild>
+            <a href="tel:09820851083">Call Showroom</a>
           </Button>
         </div>
       )}
