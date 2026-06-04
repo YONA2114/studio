@@ -118,7 +118,7 @@ export function Hero() {
         </motion.div>
       </div>
 
-      <div className="absolute bottom-6 md:bottom-10 inset-x-0 flex justify-center pointer-events-none z-20">
+      <div className="absolute bottom-6 md:bottom-10 left-0 right-0 flex justify-center pointer-events-none z-20">
         <motion.div 
           animate={{ y: [0, 12, 0] }}
           transition={{ duration: 2.5, repeat: Infinity, ease: "easeInOut" }}

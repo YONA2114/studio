@@ -10,7 +10,7 @@ import { Button } from "@/components/ui/button";
 import { useIsMobile } from "@/hooks/use-mobile";
 
 const position: [number, number] = [19.027126453501026, 73.02209967633071];
-const directionUrl = `https://www.google.com/maps/dir/?api=1&destination=${position[0]},${position[1]}`;
+const directionUrl = "https://maps.app.goo.gl/bo51JhLFfwB3v6QA9?g_st=ac";
 
 // Internal component to handle two-finger interaction logic
 function GestureHandler({ isMobile }: { isMobile: boolean }) {

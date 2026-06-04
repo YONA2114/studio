@@ -23,8 +23,7 @@ export function Contact() {
     message: ""
   });
 
-  const mapCoordinates = "19.027126453501026,73.02209967633071";
-  const directionUrl = `https://www.google.com/maps/dir/?api=1&destination=${mapCoordinates}`;
+  const directionUrl = "https://maps.app.goo.gl/bo51JhLFfwB3v6QA9?g_st=ac";
 
   const handleInputChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) => {
     const { name, value } = e.target;
