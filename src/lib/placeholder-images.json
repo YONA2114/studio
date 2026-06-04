@@ -59,6 +59,12 @@
       "description": "Detail of wood craftsmanship and grain",
       "imageUrl": "https://picsum.photos/seed/craft-1/1200/800",
       "imageHint": "wood texture"
+    },
+    {
+      "id": "walnut-dining",
+      "description": "Premium walnut dining table set in a luxury interior",
+      "imageUrl": "https://images.unsplash.com/photo-1615066390971-03e4e1c36ddf?q=80&w=2000&auto=format&fit=crop",
+      "imageHint": "walnut dining"
     }
   ]
 }

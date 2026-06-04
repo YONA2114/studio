@@ -19,6 +19,11 @@ export function Gallery() {
       size: "wide" 
     },
     { 
+      image: PlaceHolderImages.find(img => img.id === "walnut-dining")!,
+      title: "Walnut Dining", 
+      size: "tall" 
+    },
+    { 
       image: PlaceHolderImages.find(img => img.id === "wardrobe-custom")!,
       title: "Elegant Closets", 
       size: "extra-tall" 
