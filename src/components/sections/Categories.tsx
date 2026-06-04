@@ -17,6 +17,10 @@ export function Categories() {
       image: PlaceHolderImages.find(img => img.id === "bedroom-inspiration")! 
     },
     { 
+      name: "Dining Tables", 
+      image: PlaceHolderImages.find(img => img.id === "dining-table")! 
+    },
+    { 
       name: "Wardrobes", 
       image: PlaceHolderImages.find(img => img.id === "wardrobe-custom")! 
     },
