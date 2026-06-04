@@ -40,7 +40,7 @@ export function Navbar() {
       )}>
         <Link href="/" className="group">
           <span className="font-headline text-xl md:text-3xl font-bold tracking-tighter text-foreground group-hover:text-primary transition-colors">
-            LuxeGreen<span className="text-primary">Wood</span>
+            Green<span className="text-primary">Wood</span>Furniture
           </span>
         </Link>
 

@@ -1,9 +1,8 @@
-
 import type {Metadata} from 'next';
 import './globals.css';
 
 export const metadata: Metadata = {
-  title: 'LuxeGreen Wood | Premium Furniture & Showroom',
+  title: 'GreenWood Furniture | Premium Furniture & Showroom',
   description: 'Luxury furniture crafted for modern living. Discover premium mattresses, wardrobes, and custom furniture at Green Wood Furniture, Navi Mumbai.',
 };
 

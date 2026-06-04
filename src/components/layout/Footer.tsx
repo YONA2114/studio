@@ -32,7 +32,7 @@ export function Footer() {
           <div className="space-y-8">
             <Link href="/" className="inline-block">
               <span className="font-headline text-3xl font-bold tracking-tighter text-foreground">
-                LuxeGreen<span className="text-primary">Wood</span>
+                Green<span className="text-primary">Wood</span>Furniture
               </span>
             </Link>
             <p className="text-muted-foreground leading-relaxed">
@@ -95,7 +95,7 @@ export function Footer() {
 
         <div className="pt-12 border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-8">
           <p className="text-sm text-muted-foreground">
-            © {new Date().getFullYear()} LuxeGreen Wood Furniture. All Rights Reserved.
+            © {new Date().getFullYear()} Green Wood Furniture. All Rights Reserved.
           </p>
           <div className="flex gap-8">
             <Link href="#" className="text-xs uppercase tracking-widest text-muted-foreground hover:text-white">Privacy Policy</Link>
