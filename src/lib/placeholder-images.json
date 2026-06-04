@@ -1,3 +1,58 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-showroom",
+      "description": "Luxury modern furniture showroom with dark aesthetic",
+      "imageUrl": "https://picsum.photos/seed/showroom-1/1920/1080",
+      "imageHint": "luxury showroom"
+    },
+    {
+      "id": "sofa-luxury",
+      "description": "High-end designer sofa in a modern living room",
+      "imageUrl": "https://picsum.photos/seed/sofa-1/800/600",
+      "imageHint": "modern sofa"
+    },
+    {
+      "id": "mattress-premium",
+      "description": "Premium orthopedic mattress with luxury bedding",
+      "imageUrl": "https://picsum.photos/seed/mattress-1/800/600",
+      "imageHint": "luxury bed"
+    },
+    {
+      "id": "dining-table",
+      "description": "Solid walnut dining table with designer chairs",
+      "imageUrl": "https://picsum.photos/seed/dining-1/800/600",
+      "imageHint": "dining table"
+    },
+    {
+      "id": "wardrobe-custom",
+      "description": "Sleek custom walk-in wardrobe with lighting",
+      "imageUrl": "https://picsum.photos/seed/closet-1/800/600",
+      "imageHint": "luxury wardrobe"
+    },
+    {
+      "id": "office-setup",
+      "description": "Elegant home office with premium desk and chair",
+      "imageUrl": "https://picsum.photos/seed/office-1/800/600",
+      "imageHint": "home office"
+    },
+    {
+      "id": "bedroom-inspiration",
+      "description": "Cinematic bedroom setup with warm lighting",
+      "imageUrl": "https://picsum.photos/seed/bedroom-1/800/1000",
+      "imageHint": "luxury bedroom"
+    },
+    {
+      "id": "curtains-decor",
+      "description": "Premium velvet curtains in a high-end interior",
+      "imageUrl": "https://picsum.photos/seed/curtain-1/800/600",
+      "imageHint": "curtains interior"
+    },
+    {
+      "id": "craftsmanship",
+      "description": "Detail of wood craftsmanship and grain",
+      "imageUrl": "https://picsum.photos/seed/craft-1/1200/800",
+      "imageHint": "wood texture"
+    }
+  ]
 }
