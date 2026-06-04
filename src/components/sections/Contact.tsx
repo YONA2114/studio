@@ -35,16 +35,17 @@ export function Contact() {
     setIsSubmitting(true);
 
     try {
-      // Create WhatsApp message
-      const text = `*New Inquiry from Green Wood Website*%0A%0A*Name:* ${formData.name}%0A*Phone:* ${formData.phone}%0A*Interest:* ${formData.interest}%0A*Message:* ${formData.message}`;
-      const whatsappUrl = `https://wa.me/919820851083?text=${text}`;
+      // Create WhatsApp message string
+      const messageBody = `*New Inquiry from Green Wood Website*\n\n*Name:* ${formData.name}\n*Phone:* ${formData.phone}\n*Interest:* ${formData.interest}\n*Message:* ${formData.message}`;
       
-      // Open WhatsApp
+      // Encode for URL
+      const encodedMessage = encodeURIComponent(messageBody);
+      const whatsappUrl = `https://wa.me/919820851083?text=${encodedMessage}`;
+      
+      // Open WhatsApp in a new tab
       window.open(whatsappUrl, '_blank');
 
-      // Note: Full Firestore integration (saving the doc) will be completed 
-      // once the Firebase project scaffolding is fully initialized.
-      
+      // Clear form
       setFormData({ name: "", phone: "", interest: "", message: "" });
     } catch (error) {
       console.error("Form error:", error);
