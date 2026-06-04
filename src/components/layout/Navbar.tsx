@@ -2,7 +2,7 @@
 
 import React, { useState, useEffect } from "react";
 import Link from "next/link";
-import { Menu, X, Phone, MessageSquare } from "lucide-react";
+import { Menu, X, Phone } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 
@@ -19,9 +19,9 @@ export function Navbar() {
   }, []);
 
   const navLinks = [
-    { name: "Collection", href: "#categories" },
     { name: "About", href: "#about" },
-    { name: "Categories", href: "#categories" },
+    { name: "Collection", href: "#categories" },
+    { name: "AI Design", href: "#ai-match" },
     { name: "Gallery", href: "#gallery" },
     { name: "Contact", href: "#contact" },
   ];

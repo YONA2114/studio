@@ -9,6 +9,22 @@ export function Footer() {
     window.scrollTo({ top: 0, behavior: "smooth" });
   };
 
+  const quickLinks = [
+    { name: "Showroom", href: "#categories" },
+    { name: "About Us", href: "#about" },
+    { name: "AI Design Tool", href: "#ai-match" },
+    { name: "Gallery", href: "#gallery" },
+    { name: "Contact Us", href: "#contact" },
+  ];
+
+  const collectionLinks = [
+    { name: "Sleepwell Mattresses", href: "#categories" },
+    { name: "Luxury Sofas", href: "#categories" },
+    { name: "Handcrafted Beds", href: "#categories" },
+    { name: "Office Executive", href: "#categories" },
+    { name: "Custom Wardrobes", href: "#categories" },
+  ];
+
   return (
     <footer className="bg-walnut-charcoal pt-24 pb-12 border-t border-white/5">
       <div className="max-w-7xl mx-auto px-6">
@@ -35,10 +51,10 @@ export function Footer() {
           <div>
             <h4 className="text-lg font-bold mb-8 uppercase tracking-widest text-primary">Quick Links</h4>
             <ul className="space-y-4">
-              {["Showroom", "About Us", "Inspiration Gallery", "Contact Us"].map((item, i) => (
+              {quickLinks.map((link, i) => (
                 <li key={i}>
-                  <Link href="#" className="text-muted-foreground hover:text-white transition-colors">
-                    {item}
+                  <Link href={link.href} className="text-muted-foreground hover:text-white transition-colors">
+                    {link.name}
                   </Link>
                 </li>
               ))}
@@ -48,10 +64,10 @@ export function Footer() {
           <div>
             <h4 className="text-lg font-bold mb-8 uppercase tracking-widest text-primary">Collections</h4>
             <ul className="space-y-4">
-              {["Sleepwell Mattresses", "Luxury Sofas", "Handcrafted Beds", "Office Executive", "Custom Wardrobes"].map((item, i) => (
+              {collectionLinks.map((link, i) => (
                 <li key={i}>
-                  <Link href="#" className="text-muted-foreground hover:text-white transition-colors">
-                    {item}
+                  <Link href={link.href} className="text-muted-foreground hover:text-white transition-colors">
+                    {link.name}
                   </Link>
                 </li>
               ))}
@@ -70,8 +86,8 @@ export function Footer() {
                 <p className="text-sm text-muted-foreground">098208 51083</p>
               </div>
               <div className="flex gap-4">
-                <Mail className="text-primary h-5 w-5 shrink-0" />
-                <p className="text-sm text-muted-foreground">hello@luxegreenwood.com</p>
+                <Phone className="text-primary h-5 w-5 shrink-0" />
+                <p className="text-sm text-muted-foreground">098335 15583</p>
               </div>
             </div>
           </div>
