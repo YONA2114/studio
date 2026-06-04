@@ -107,7 +107,7 @@ export function Contact() {
           className="w-full h-[450px] rounded-[2.5rem] overflow-hidden glass border border-white/10 shadow-2xl"
         >
           <iframe 
-            src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d3771.4938!2d73.022057!3d19.027492!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7c3905e3f438f%3A0xe67008779c13b29c!2sGreen%20Wood%20Furniture!5e0!3m2!1sen!2sin!4v1709661413155!5m2!1sen!2sin" 
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3771.4938!2d73.022057!3d19.027492!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7c3905e3f438f%3A0xe67008779c13b29c!2sGreen%20Wood%20Furniture!5e0!3m2!1sen!2sin!4v1709661413155!5m2!1sen!2sin" 
             width="100%" 
             height="100%" 
             style={{ border: 0 }} 
