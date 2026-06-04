@@ -2,13 +2,21 @@
 "use client";
 
 import React from "react";
+import dynamic from "next/dynamic";
 import { motion } from "framer-motion";
 import { Phone, MapPin, Clock, MessageCircle, Navigation } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 
+const StoreMap = dynamic(() => import("./StoreMap"), { 
+  ssr: false,
+  loading: () => <div className="w-full h-full bg-walnut-charcoal/20 animate-pulse rounded-[2.5rem]" />
+});
+
 export function Contact() {
+  const mapCoordinates = "19.027126453501026,73.02209967633071";
+
   return (
     <section id="contact" className="py-24">
       <div className="max-w-7xl mx-auto px-6">
@@ -57,7 +65,7 @@ export function Contact() {
 
             <div className="flex flex-wrap gap-4">
               <Button asChild size="lg" className="rounded-full bg-primary hover:bg-primary/90 px-8 h-14">
-                <a href="https://maps.app.goo.gl/yn6NP6pW2SqmsF5b7" target="_blank" rel="noopener noreferrer">
+                <a href={`https://www.google.com/maps?q=${mapCoordinates}`} target="_blank" rel="noopener noreferrer">
                   <Navigation className="mr-2 h-5 w-5" /> Get Directions
                 </a>
               </Button>
@@ -104,18 +112,9 @@ export function Contact() {
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
-          className="w-full h-[450px] rounded-[2.5rem] overflow-hidden glass border border-white/10 shadow-2xl"
+          className="w-full h-[500px]"
         >
-          <iframe 
-            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3771.4938!2d73.022057!3d19.027492!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7c3905e3f438f%3A0xe67008779c13b29c!2sGreen%20Wood%20Furniture!5e0!3m2!1sen!2sin!4v1709661413155!5m2!1sen!2sin" 
-            width="100%" 
-            height="100%" 
-            style={{ border: 0 }} 
-            allowFullScreen={true} 
-            loading="lazy" 
-            referrerPolicy="no-referrer-when-downgrade"
-            className="w-full h-full"
-          ></iframe>
+          <StoreMap />
         </motion.div>
       </div>
     </section>
