@@ -2,16 +2,61 @@
 "use client";
 
 import React, { useEffect, useState } from "react";
-import { MapContainer, TileLayer, Marker, Popup } from "react-leaflet";
+import { MapContainer, TileLayer, Marker, Popup, useMap } from "react-leaflet";
 import L from "leaflet";
 import "leaflet/dist/leaflet.css";
 import { Store, Phone, Navigation, Star } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import { useIsMobile } from "@/hooks/use-mobile";
 
 const position: [number, number] = [19.027126453501026, 73.02209967633071];
 
+// Internal component to handle two-finger interaction logic
+function GestureHandler({ isMobile }: { isMobile: boolean }) {
+  const map = useMap();
+
+  useEffect(() => {
+    if (!isMobile) return;
+
+    // Initially disable dragging on mobile to allow page scrolling
+    map.dragging.disable();
+    if (map.touchZoom) map.touchZoom.disable();
+    if (map.doubleClickZoom) map.doubleClickZoom.disable();
+
+    const handleTouchStart = (e: TouchEvent) => {
+      // If two or more fingers are detected, enable map interaction
+      if (e.touches.length >= 2) {
+        map.dragging.enable();
+        if (map.touchZoom) map.touchZoom.enable();
+      } else {
+        // Otherwise keep it disabled so the page can scroll
+        map.dragging.disable();
+        if (map.touchZoom) map.touchZoom.disable();
+      }
+    };
+
+    const handleTouchEnd = () => {
+      // Reset to disabled when fingers are lifted
+      map.dragging.disable();
+      if (map.touchZoom) map.touchZoom.disable();
+    };
+
+    const container = map.getContainer();
+    container.addEventListener("touchstart", handleTouchStart, { passive: true });
+    container.addEventListener("touchend", handleTouchEnd);
+    
+    return () => {
+      container.removeEventListener("touchstart", handleTouchStart);
+      container.removeEventListener("touchend", handleTouchEnd);
+    };
+  }, [map, isMobile]);
+
+  return null;
+}
+
 export default function StoreMap() {
   const [mounted, setMounted] = useState(false);
+  const isMobile = useIsMobile();
 
   useEffect(() => {
     setMounted(true);
@@ -37,12 +82,15 @@ export default function StoreMap() {
         center={position}
         zoom={18}
         scrollWheelZoom={false}
+        dragging={!isMobile}
+        touchZoom={!isMobile}
         className="w-full h-full z-0"
       >
         <TileLayer
           attribution='&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
           url="https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png"
         />
+        <GestureHandler isMobile={isMobile} />
         <Marker position={position} icon={customIcon}>
           <Popup className="custom-leaflet-popup">
             <div className="p-4 min-w-[280px] space-y-4">
@@ -108,6 +156,12 @@ export default function StoreMap() {
         }
         .leaflet-container {
           filter: contrast(1.1) saturate(1.1);
+        }
+        /* Ensure the map doesn't swallow vertical scroll on mobile */
+        @media (max-width: 768px) {
+          .leaflet-container {
+            touch-action: pan-y !important;
+          }
         }
       `}</style>
     </div>
