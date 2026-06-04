@@ -21,7 +21,6 @@ export function Navbar() {
   const navLinks = [
     { name: "About", href: "#about" },
     { name: "Collection", href: "#categories" },
-    { name: "AI Design", href: "#ai-match" },
     { name: "Gallery", href: "#gallery" },
     { name: "Contact", href: "#contact" },
   ];

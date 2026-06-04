@@ -12,7 +12,6 @@ export function Footer() {
   const quickLinks = [
     { name: "Showroom", href: "#categories" },
     { name: "About Us", href: "#about" },
-    { name: "AI Design Tool", href: "#ai-match" },
     { name: "Gallery", href: "#gallery" },
     { name: "Contact Us", href: "#contact" },
   ];
