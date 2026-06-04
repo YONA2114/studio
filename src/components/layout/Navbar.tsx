@@ -59,7 +59,7 @@ export function Navbar() {
         {/* Actions */}
         <div className="hidden md:flex items-center space-x-4">
           <Button variant="ghost" size="icon" className="rounded-full" asChild>
-            <a href="tel:09820851083">
+            <a href="tel:+919820851083" aria-label="Call Showroom">
               <Phone className="h-4 w-4" />
             </a>
           </Button>
@@ -99,7 +99,7 @@ export function Navbar() {
             ))}
             <div className="pt-2 flex flex-col gap-3">
               <Button className="w-full rounded-full bg-primary py-6 text-base font-bold" asChild>
-                <a href="tel:09820851083">Call Now</a>
+                <a href="tel:+919820851083">Call Now</a>
               </Button>
               <Button variant="outline" className="w-full rounded-full glass py-6 text-base font-bold" onClick={() => setIsMobileMenuOpen(false)} asChild>
                 <a href="#contact">Inquiry</a>

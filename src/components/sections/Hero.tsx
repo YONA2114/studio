@@ -4,7 +4,7 @@ import React, { useState, useEffect } from "react";
 import Image from "next/image";
 import { motion } from "framer-motion";
 import { Button } from "@/components/ui/button";
-import { ChevronDown, PlayCircle } from "lucide-react";
+import { ChevronDown } from "lucide-react";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
 import { cn } from "@/lib/utils";
 
@@ -109,9 +109,10 @@ export function Hero() {
               <ChevronDown className="ml-2 h-5 w-5 transition-transform group-hover:translate-y-1" />
             </a>
           </Button>
-          <Button size="lg" variant="outline" className="w-full sm:w-auto rounded-full px-10 h-14 md:h-16 text-base md:text-lg font-bold glass hover:bg-white/10 group">
-            <PlayCircle className="mr-2 h-5 w-5" />
-            Virtual Tour
+          <Button size="lg" variant="outline" className="w-full sm:w-auto rounded-full px-10 h-14 md:h-16 text-base md:text-lg font-bold glass hover:bg-white/10 group" asChild>
+            <a href="tel:+919820851083">
+              Call Showroom
+            </a>
           </Button>
         </motion.div>
       </div>
@@ -119,7 +120,7 @@ export function Hero() {
       <motion.div 
         animate={{ y: [0, 12, 0] }}
         transition={{ duration: 2.5, repeat: Infinity, ease: "easeInOut" }}
-        className="absolute bottom-6 md:bottom-10 inset-x-0 mx-auto w-fit text-muted-foreground flex flex-col items-center gap-2 z-20"
+        className="absolute bottom-6 md:bottom-10 left-1/2 -translate-x-1/2 w-fit text-muted-foreground flex flex-col items-center gap-2 z-20"
       >
         <span className="text-[9px] md:text-[10px] uppercase tracking-[0.3em] font-bold">Scroll</span>
         <div className="w-[1px] h-8 md:h-12 bg-gradient-to-b from-primary to-transparent" />
