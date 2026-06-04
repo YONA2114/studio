@@ -76,7 +76,7 @@ export function Contact() {
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
                   <div className="space-y-2">
                     <label className="text-xs font-bold uppercase tracking-widest text-muted-foreground">Full Name</label>
-                    <Input placeholder="John Doe" className="h-12 bg-white/5 border-white/10 rounded-xl" />
+                    <Input placeholder="Enter name" className="h-12 bg-white/5 border-white/10 rounded-xl" />
                   </div>
                   <div className="space-y-2">
                     <label className="text-xs font-bold uppercase tracking-widest text-muted-foreground">Phone Number</label>
