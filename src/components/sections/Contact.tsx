@@ -24,6 +24,7 @@ export function Contact() {
   });
 
   const mapCoordinates = "19.027126453501026,73.02209967633071";
+  const directionUrl = `https://www.google.com/maps/dir/?api=1&destination=${mapCoordinates}`;
 
   const handleInputChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) => {
     const { name, value } = e.target;
@@ -102,7 +103,7 @@ export function Contact() {
 
             <div className="flex flex-wrap gap-4">
               <Button asChild size="lg" className="rounded-full bg-primary hover:bg-primary/90 px-8 h-14">
-                <a href={`https://www.google.com/maps?q=${mapCoordinates}`} target="_blank" rel="noopener noreferrer">
+                <a href={directionUrl} target="_blank" rel="noopener noreferrer">
                   <Navigation className="mr-2 h-5 w-5" /> Get Directions
                 </a>
               </Button>

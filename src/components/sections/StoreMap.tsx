@@ -10,6 +10,7 @@ import { Button } from "@/components/ui/button";
 import { useIsMobile } from "@/hooks/use-mobile";
 
 const position: [number, number] = [19.027126453501026, 73.02209967633071];
+const directionUrl = `https://www.google.com/maps/dir/?api=1&destination=${position[0]},${position[1]}`;
 
 // Internal component to handle two-finger interaction logic
 function GestureHandler({ isMobile }: { isMobile: boolean }) {
@@ -120,7 +121,7 @@ export default function StoreMap() {
                   </a>
                 </Button>
                 <Button asChild variant="outline" size="sm" className="w-full rounded-full border-primary/20 hover:bg-primary/5 font-bold h-10">
-                  <a href={`https://www.google.com/maps?q=${position[0]},${position[1]}`} target="_blank" rel="noopener noreferrer">
+                  <a href={directionUrl} target="_blank" rel="noopener noreferrer">
                     <Navigation className="mr-2 h-4 w-4" /> Get Directions
                   </a>
                 </Button>
