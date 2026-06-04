@@ -1,3 +1,4 @@
+
 "use client";
 
 import React from "react";
@@ -16,11 +17,6 @@ export function Gallery() {
       image: PlaceHolderImages.find(img => img.id === "sofa-luxury")!,
       title: "Modern Lounge", 
       size: "wide" 
-    },
-    { 
-      image: PlaceHolderImages.find(img => img.id === "dining-table")!,
-      title: "Walnut Dining", 
-      size: "square" 
     },
     { 
       image: PlaceHolderImages.find(img => img.id === "wardrobe-custom")!,

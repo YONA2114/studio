@@ -1,3 +1,4 @@
+
 "use client";
 
 import React from "react";
@@ -22,10 +23,6 @@ export function Categories() {
     { 
       name: "Sofa Sets", 
       image: PlaceHolderImages.find(img => img.id === "sofa-luxury")! 
-    },
-    { 
-      name: "Dining Tables", 
-      image: PlaceHolderImages.find(img => img.id === "dining-table")! 
     },
     { 
       name: "Office Furniture", 
