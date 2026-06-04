@@ -57,7 +57,7 @@ export function Contact() {
 
             <div className="flex flex-wrap gap-4">
               <Button asChild size="lg" className="rounded-full bg-primary hover:bg-primary/90 px-8 h-14">
-                <a href="https://maps.app.goo.gl/9P8yW6T7X7vXoKzX7" target="_blank" rel="noopener noreferrer">
+                <a href="https://maps.app.goo.gl/4Cyvq56cu9m3nTBR6" target="_blank" rel="noopener noreferrer">
                   <Navigation className="mr-2 h-5 w-5" /> Get Directions
                 </a>
               </Button>
