@@ -41,6 +41,12 @@ const nextConfig: NextConfig = {
         port: '',
         pathname: '/**',
       },
+      {
+        protocol: 'https',
+        hostname: 'www.99acres.com',
+        port: '',
+        pathname: '/**',
+      },
     ],
   },
 };
