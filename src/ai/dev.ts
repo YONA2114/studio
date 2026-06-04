@@ -1,4 +1,4 @@
 import { config } from 'dotenv';
 config();
 
-import '@/ai/flows/ai-room-matchmaker.ts';
+// AI flows are imported here for Genkit development
