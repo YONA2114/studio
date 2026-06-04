@@ -1,20 +1,38 @@
-
 "use client";
 
 import React from "react";
 import { motion } from "framer-motion";
 import Image from "next/image";
-
-const categories = [
-  { name: "Mattresses", image: "https://picsum.photos/seed/cat-1/600/800" },
-  { name: "Double Beds", image: "https://picsum.photos/seed/cat-2/600/800" },
-  { name: "Wardrobes", image: "https://picsum.photos/seed/cat-3/600/800" },
-  { name: "Sofa Sets", image: "https://picsum.photos/seed/cat-4/600/800" },
-  { name: "Dining Tables", image: "https://picsum.photos/seed/cat-5/600/800" },
-  { name: "Office Furniture", image: "https://picsum.photos/seed/cat-6/600/800" },
-];
+import { PlaceHolderImages } from "@/lib/placeholder-images";
 
 export function Categories() {
+  const categories = [
+    { 
+      name: "Mattresses", 
+      image: PlaceHolderImages.find(img => img.id === "mattress-premium")! 
+    },
+    { 
+      name: "Double Beds", 
+      image: PlaceHolderImages.find(img => img.id === "bedroom-inspiration")! 
+    },
+    { 
+      name: "Wardrobes", 
+      image: PlaceHolderImages.find(img => img.id === "wardrobe-custom")! 
+    },
+    { 
+      name: "Sofa Sets", 
+      image: PlaceHolderImages.find(img => img.id === "sofa-luxury")! 
+    },
+    { 
+      name: "Dining Tables", 
+      image: PlaceHolderImages.find(img => img.id === "dining-table")! 
+    },
+    { 
+      name: "Office Furniture", 
+      image: PlaceHolderImages.find(img => img.id === "office-setup")! 
+    },
+  ];
+
   return (
     <section id="categories" className="py-24 bg-walnut-charcoal/50">
       <div className="max-w-7xl mx-auto px-6">
@@ -36,13 +54,14 @@ export function Categories() {
               whileInView={{ opacity: 1, y: 0 }}
               transition={{ delay: i * 0.1 }}
               viewport={{ once: true }}
-              className="group relative h-[400px] overflow-hidden rounded-3xl cursor-pointer"
+              className="group relative h-[450px] overflow-hidden rounded-3xl cursor-pointer"
             >
               <Image
-                src={cat.image}
+                src={cat.image.imageUrl}
                 alt={cat.name}
                 fill
                 className="object-cover transition-transform duration-700 group-hover:scale-110"
+                data-ai-hint={cat.image.imageHint}
               />
               <div className="absolute inset-0 bg-gradient-to-t from-black via-black/20 to-transparent transition-opacity group-hover:opacity-90" />
               
