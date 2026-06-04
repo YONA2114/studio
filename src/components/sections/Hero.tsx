@@ -1,15 +1,33 @@
 
 "use client";
 
-import React from "react";
+import React, { useState, useEffect } from "react";
 import Image from "next/image";
 import { motion } from "framer-motion";
 import { Button } from "@/components/ui/button";
 import { ChevronDown, PlayCircle } from "lucide-react";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
 
+interface Particle {
+  x: string;
+  y: string;
+  duration: number;
+}
+
 export function Hero() {
   const heroImage = PlaceHolderImages.find(img => img.id === "hero-showroom")!;
+  const [particles, setParticles] = useState<Particle[]>([]);
+  const [mounted, setMounted] = useState(false);
+
+  useEffect(() => {
+    setMounted(true);
+    const newParticles = [...Array(20)].map(() => ({
+      x: Math.random() * 100 + "%",
+      y: Math.random() * 100 + "%",
+      duration: Math.random() * 5 + 5,
+    }));
+    setParticles(newParticles);
+  }, []);
 
   return (
     <section className="relative h-screen w-full overflow-hidden flex items-center justify-center">
@@ -33,13 +51,13 @@ export function Hero() {
 
       {/* Floating Particles Simulation */}
       <div className="absolute inset-0 pointer-events-none">
-        {[...Array(20)].map((_, i) => (
+        {mounted && particles.map((particle, i) => (
           <motion.div
             key={i}
             className="absolute w-1 h-1 bg-primary/30 rounded-full"
             initial={{ 
-              x: Math.random() * 100 + "%", 
-              y: Math.random() * 100 + "%",
+              x: particle.x, 
+              y: particle.y,
               opacity: 0 
             }}
             animate={{ 
@@ -47,7 +65,7 @@ export function Hero() {
               opacity: [0, 1, 0] 
             }}
             transition={{ 
-              duration: Math.random() * 5 + 5, 
+              duration: particle.duration, 
               repeat: Infinity,
               ease: "linear"
             }}
