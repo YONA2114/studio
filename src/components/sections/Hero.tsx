@@ -6,6 +6,7 @@ import { motion } from "framer-motion";
 import { Button } from "@/components/ui/button";
 import { ChevronDown, PlayCircle } from "lucide-react";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
+import { cn } from "@/lib/utils";
 
 interface Particle {
   x: string;
@@ -17,6 +18,7 @@ export function Hero() {
   const heroImage = PlaceHolderImages.find(img => img.id === "hero-showroom")!;
   const [particles, setParticles] = useState<Particle[]>([]);
   const [mounted, setMounted] = useState(false);
+  const [isOpen, setIsOpen] = useState<boolean | null>(null);
 
   useEffect(() => {
     setMounted(true);
@@ -26,6 +28,16 @@ export function Hero() {
       duration: Math.random() * 5 + 5,
     }));
     setParticles(newParticles);
+
+    const checkStatus = () => {
+      const now = new Date();
+      const hour = now.getHours();
+      // Showroom hours: 10:00 AM to 10:00 PM (22:00)
+      setIsOpen(hour >= 10 && hour < 22);
+    };
+    checkStatus();
+    const interval = setInterval(checkStatus, 60000);
+    return () => clearInterval(interval);
   }, []);
 
   return (
@@ -65,10 +77,16 @@ export function Hero() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8 }}
         >
-          <span className="inline-block mb-4 md:mb-6 px-4 py-1 glass rounded-full text-[10px] md:text-sm font-bold tracking-[0.2em] md:tracking-[0.3em] uppercase text-primary">
-            Navi Mumbai's Finest Showroom
+          <span className="inline-flex items-center gap-2 mb-4 md:mb-6 px-4 py-1 glass rounded-full text-[10px] md:text-sm font-bold tracking-[0.2em] md:tracking-[0.3em] uppercase text-primary">
+            {mounted && isOpen !== null && (
+              <span className={cn(
+                "w-2 h-2 rounded-full shrink-0",
+                isOpen ? "bg-green-500 animate-pulse shadow-[0_0_8px_rgba(34,197,94,0.6)]" : "bg-red-500 shadow-[0_0_8px_rgba(239,68,68,0.6)]"
+              )} />
+            )}
+            Navi Mumbai&apos;s Finest Showroom
           </span>
-          <h1 className="text-4xl md:text-8xl font-headline font-bold leading-tight mb-6 md:mb-8 tracking-tighter">
+          <h1 className="text-4xl md:text-8xl font-headline font-bold leading-tight mb-6 md:mb-8 tracking-tighter text-white">
             Luxury Furniture <br className="hidden md:block" />
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary via-walnut-gold to-primary">
               For Modern Living
